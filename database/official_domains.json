@@ -1,0 +1,342 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "description": "Verified official domain registry for LINKGUARD official website & impersonation verification.",
+    "policy": "Absence from this registry yields UNKNOWN, never automatically FAKE."
+  },
+  "entities": [
+    {
+      "id": "bca",
+      "name": "PT Bank Central Asia Tbk (BCA)",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bca.co.id", "klikbca.com", "mybca.co.id"],
+      "brand_keywords": ["bca", "klikbca", "mybca", "bankbca"],
+      "official_reference": "https://www.bca.co.id"
+    },
+    {
+      "id": "mandiri",
+      "name": "PT Bank Mandiri (Persero) Tbk",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bankmandiri.co.id", "livinbymandiri.com"],
+      "brand_keywords": ["bankmandiri", "mandiri", "livin"],
+      "official_reference": "https://www.bankmandiri.co.id"
+    },
+    {
+      "id": "bri",
+      "name": "PT Bank Rakyat Indonesia (Persero) Tbk (BRI)",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bri.co.id", "brimo.bri.co.id"],
+      "brand_keywords": ["bri", "brimo", "bankbri", "ib-bri"],
+      "official_reference": "https://bri.co.id"
+    },
+    {
+      "id": "bni",
+      "name": "PT Bank Negara Indonesia (Persero) Tbk (BNI)",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bni.co.id", "ibank.bni.co.id"],
+      "brand_keywords": ["bni", "bankbni", "wondr"],
+      "official_reference": "https://www.bni.co.id"
+    },
+    {
+      "id": "bsi",
+      "name": "PT Bank Syariah Indonesia Tbk (BSI)",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bankbsi.co.id"],
+      "brand_keywords": ["bankbsi", "bsimobile"],
+      "official_reference": "https://www.bankbsi.co.id"
+    },
+    {
+      "id": "cimbniaga",
+      "name": "PT Bank CIMB Niaga Tbk",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["cimbniaga.co.id", "octoclicks.co.id"],
+      "brand_keywords": ["cimbniaga", "octoclicks", "octomobile"],
+      "official_reference": "https://www.cimbniaga.co.id"
+    },
+    {
+      "id": "bi",
+      "name": "Bank Indonesia",
+      "category": "Banking & Finance",
+      "country": "ID",
+      "official_domains": ["bi.go.id"],
+      "brand_keywords": ["bankindonesia"],
+      "official_reference": "https://www.bi.go.id"
+    },
+    {
+      "id": "ojk",
+      "name": "Otoritas Jasa Keuangan (OJK)",
+      "category": "Government & Regulator",
+      "country": "ID",
+      "official_domains": ["ojk.go.id"],
+      "brand_keywords": ["ojk"],
+      "official_reference": "https://www.ojk.go.id"
+    },
+    {
+      "id": "dana",
+      "name": "DANA Indonesia",
+      "category": "E-Wallet & Payment",
+      "country": "ID",
+      "official_domains": ["dana.id"],
+      "brand_keywords": ["dana", "danakaget", "dompetdana"],
+      "official_reference": "https://www.dana.id"
+    },
+    {
+      "id": "ovo",
+      "name": "OVO Indonesia",
+      "category": "E-Wallet & Payment",
+      "country": "ID",
+      "official_domains": ["ovo.id"],
+      "brand_keywords": ["ovo"],
+      "official_reference": "https://www.ovo.id"
+    },
+    {
+      "id": "gopay",
+      "name": "GoPay / GoTo Financial",
+      "category": "E-Wallet & Payment",
+      "country": "ID",
+      "official_domains": ["gopay.co.id", "gojek.com", "gotocompany.com"],
+      "brand_keywords": ["gopay", "gojek"],
+      "official_reference": "https://gopay.co.id"
+    },
+    {
+      "id": "linkaja",
+      "name": "LinkAja",
+      "category": "E-Wallet & Payment",
+      "country": "ID",
+      "official_domains": ["linkaja.id"],
+      "brand_keywords": ["linkaja"],
+      "official_reference": "https://www.linkaja.id"
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal, Inc.",
+      "category": "E-Wallet & Payment",
+      "country": "Global",
+      "official_domains": ["paypal.com", "paypal.me"],
+      "brand_keywords": ["paypal"],
+      "official_reference": "https://www.paypal.com"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe, Inc.",
+      "category": "E-Wallet & Payment",
+      "country": "Global",
+      "official_domains": ["stripe.com"],
+      "brand_keywords": ["stripe"],
+      "official_reference": "https://stripe.com"
+    },
+    {
+      "id": "google",
+      "name": "Google LLC",
+      "category": "Tech & Cloud",
+      "country": "Global",
+      "official_domains": ["google.com", "accounts.google.com", "youtube.com", "gmail.com", "googleapis.com"],
+      "brand_keywords": ["google", "gmail", "youtube"],
+      "official_reference": "https://www.google.com"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Corporation",
+      "category": "Tech & Cloud",
+      "country": "Global",
+      "official_domains": ["microsoft.com", "live.com", "outlook.com", "office.com", "azure.com"],
+      "brand_keywords": ["microsoft", "outlook", "office365", "onedrive", "azure"],
+      "official_reference": "https://www.microsoft.com"
+    },
+    {
+      "id": "apple",
+      "name": "Apple Inc.",
+      "category": "Tech & Cloud",
+      "country": "Global",
+      "official_domains": ["apple.com", "icloud.com"],
+      "brand_keywords": ["apple", "icloud", "appleid"],
+      "official_reference": "https://www.apple.com"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon.com, Inc.",
+      "category": "E-Commerce & Cloud",
+      "country": "Global",
+      "official_domains": ["amazon.com", "aws.amazon.com"],
+      "brand_keywords": ["amazon", "aws"],
+      "official_reference": "https://www.amazon.com"
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms, Inc.",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["facebook.com", "instagram.com", "whatsapp.com", "meta.com", "threads.net"],
+      "brand_keywords": ["facebook", "instagram", "whatsapp", "meta"],
+      "official_reference": "https://about.meta.com"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Messenger",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["telegram.org", "t.me"],
+      "brand_keywords": ["telegram"],
+      "official_reference": "https://telegram.org"
+    },
+    {
+      "id": "discord",
+      "name": "Discord Inc.",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["discord.com", "discord.gg"],
+      "brand_keywords": ["discord", "discordapp"],
+      "official_reference": "https://discord.com"
+    },
+    {
+      "id": "x_twitter",
+      "name": "X Corp.",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["x.com", "twitter.com"],
+      "brand_keywords": ["twitter"],
+      "official_reference": "https://x.com"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn Corporation",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["linkedin.com"],
+      "brand_keywords": ["linkedin"],
+      "official_reference": "https://www.linkedin.com"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "category": "Social & Messaging",
+      "country": "Global",
+      "official_domains": ["tiktok.com"],
+      "brand_keywords": ["tiktok"],
+      "official_reference": "https://www.tiktok.com"
+    },
+    {
+      "id": "github",
+      "name": "GitHub, Inc.",
+      "category": "Security & Dev",
+      "country": "Global",
+      "official_domains": ["github.com", "githubusercontent.com"],
+      "brand_keywords": ["github"],
+      "official_reference": "https://github.com"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare, Inc.",
+      "category": "Security & Dev",
+      "country": "Global",
+      "official_domains": ["cloudflare.com"],
+      "brand_keywords": ["cloudflare"],
+      "official_reference": "https://www.cloudflare.com"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "Tech & Cloud",
+      "country": "Global",
+      "official_domains": ["openai.com", "chatgpt.com"],
+      "brand_keywords": ["openai", "chatgpt"],
+      "official_reference": "https://openai.com"
+    },
+    {
+      "id": "tokopedia",
+      "name": "Tokopedia",
+      "category": "E-Commerce",
+      "country": "ID",
+      "official_domains": ["tokopedia.com"],
+      "brand_keywords": ["tokopedia"],
+      "official_reference": "https://www.tokopedia.com"
+    },
+    {
+      "id": "shopee",
+      "name": "Shopee Indonesia",
+      "category": "E-Commerce",
+      "country": "ID",
+      "official_domains": ["shopee.co.id", "shopee.com"],
+      "brand_keywords": ["shopee"],
+      "official_reference": "https://shopee.co.id"
+    },
+    {
+      "id": "blibli",
+      "name": "Blibli",
+      "category": "E-Commerce",
+      "country": "ID",
+      "official_domains": ["blibli.com"],
+      "brand_keywords": ["blibli"],
+      "official_reference": "https://www.blibli.com"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix, Inc.",
+      "category": "Media & Streaming",
+      "country": "Global",
+      "official_domains": ["netflix.com"],
+      "brand_keywords": ["netflix"],
+      "official_reference": "https://www.netflix.com"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "category": "Crypto & Exchange",
+      "country": "Global",
+      "official_domains": ["binance.com"],
+      "brand_keywords": ["binance"],
+      "official_reference": "https://www.binance.com"
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "category": "Crypto & Exchange",
+      "country": "Global",
+      "official_domains": ["coinbase.com"],
+      "brand_keywords": ["coinbase"],
+      "official_reference": "https://www.coinbase.com"
+    },
+    {
+      "id": "indodax",
+      "name": "Indodax",
+      "category": "Crypto & Exchange",
+      "country": "ID",
+      "official_domains": ["indodax.com"],
+      "brand_keywords": ["indodax"],
+      "official_reference": "https://indodax.com"
+    },
+    {
+      "id": "pajak",
+      "name": "Direktorat Jenderal Pajak RI",
+      "category": "Government & Regulator",
+      "country": "ID",
+      "official_domains": ["pajak.go.id"],
+      "brand_keywords": ["pajak", "djp", "coretax"],
+      "official_reference": "https://www.pajak.go.id"
+    },
+    {
+      "id": "komdigi",
+      "name": "Kementerian Komunikasi dan Digital RI",
+      "category": "Government & Regulator",
+      "country": "ID",
+      "official_domains": ["komdigi.go.id", "kominfo.go.id"],
+      "brand_keywords": ["komdigi", "kominfo"],
+      "official_reference": "https://www.komdigi.go.id"
+    },
+    {
+      "id": "bssn",
+      "name": "Badan Siber dan Sandi Negara (BSSN)",
+      "category": "Government & Regulator",
+      "country": "ID",
+      "official_domains": ["bssn.go.id"],
+      "brand_keywords": ["bssn"],
+      "official_reference": "https://www.bssn.go.id"
+    }
+  ]
+}
